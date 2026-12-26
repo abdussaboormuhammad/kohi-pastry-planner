@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T10:44:59-06:00",
+  "generated_at": "2026-12-26T09:49:16-06:00",
   "timezone": "America/Chicago",
   "location": {
     "lat": 36.3729,
@@ -8,68 +8,68 @@
   "business_hours": "06:00-14:00 hourly readings (Kohi open 6 AM-3 PM Central)",
   "aggregation": "mean of temp/precip/humidity/wind, mode of condition",
   "days": {
-    "2026-12-25": {
-      "temp_f": 38.2,
-      "precip_in": 0.0,
-      "humidity_pct": 44.3,
-      "wind_mph": 15.1,
-      "weather_condition": "clear",
-      "hours_used": 9
-    },
     "2026-12-26": {
-      "temp_f": 46.8,
+      "temp_f": 50.9,
       "precip_in": 0.0,
-      "humidity_pct": 64.4,
-      "wind_mph": 19.0,
-      "weather_condition": "clear",
+      "humidity_pct": 53.6,
+      "wind_mph": 16.3,
+      "weather_condition": "cloudy",
       "hours_used": 9
     },
     "2026-12-27": {
-      "temp_f": 39.7,
+      "temp_f": 39.9,
       "precip_in": 0.0,
-      "humidity_pct": 60.3,
-      "wind_mph": 7.3,
+      "humidity_pct": 71.7,
+      "wind_mph": 10.3,
       "weather_condition": "clear",
       "hours_used": 9
     },
     "2026-12-28": {
-      "temp_f": 39.1,
+      "temp_f": 41.2,
       "precip_in": 0.0,
-      "humidity_pct": 62.2,
+      "humidity_pct": 61.1,
       "wind_mph": 9.9,
       "weather_condition": "cloudy",
       "hours_used": 9
     },
     "2026-12-29": {
-      "temp_f": 37.9,
+      "temp_f": 36.7,
       "precip_in": 0.0,
-      "humidity_pct": 70.7,
-      "wind_mph": 2.9,
-      "weather_condition": "clear",
+      "humidity_pct": 75.7,
+      "wind_mph": 4.5,
+      "weather_condition": "cloudy",
       "hours_used": 9
     },
     "2026-12-30": {
-      "temp_f": 43.5,
+      "temp_f": 41.4,
       "precip_in": 0.0,
-      "humidity_pct": 51.2,
-      "wind_mph": 15.0,
+      "humidity_pct": 60.8,
+      "wind_mph": 12.8,
       "weather_condition": "cloudy",
       "hours_used": 9
     },
     "2026-12-31": {
-      "temp_f": 51.1,
+      "temp_f": 49.7,
       "precip_in": 0.0,
-      "humidity_pct": 85.9,
-      "wind_mph": 13.2,
+      "humidity_pct": 79.1,
+      "wind_mph": 16.1,
       "weather_condition": "cloudy",
       "hours_used": 9
     },
     "2027-01-01": {
-      "temp_f": 55.2,
+      "temp_f": 59.5,
       "precip_in": 0.0,
-      "humidity_pct": 74.3,
-      "wind_mph": 3.5,
-      "weather_condition": "cloudy",
+      "humidity_pct": 75.7,
+      "wind_mph": 12.8,
+      "weather_condition": "clear",
+      "hours_used": 9
+    },
+    "2027-01-02": {
+      "temp_f": 59.4,
+      "precip_in": 0.0,
+      "humidity_pct": 84.3,
+      "wind_mph": 10.5,
+      "weather_condition": "clear",
       "hours_used": 9
     }
   }
